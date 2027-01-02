@@ -1,0 +1,1 @@
+export default function Footer(){return <footer className="mt-16 bg-slate-900 text-slate-300"><div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-3 px-4 py-8 text-sm"><span className="font-semibold text-white">CampusFix</span><span>© 2027 CampusFix · TBI-GEU Winter Internship</span></div></footer>}
